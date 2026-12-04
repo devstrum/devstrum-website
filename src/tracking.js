@@ -19,8 +19,14 @@ export function captureClickId() {
   if (typeof window === 'undefined') return;
   try {
     const params = new URLSearchParams(window.location.search);
-    const c = params.get('c');
-    if (c) localStorage.setItem(CLICK_ID_KEY, c);
+    // Our own ?c= links win; otherwise label the ad or campaign the visitor came from,
+    // so a booking from Google or Meta ads is not reported as "unknown".
+    const c =
+      params.get('c') ||
+      (params.get('gclid') && 'google-ads') ||
+      (params.get('fbclid') && 'meta') ||
+      (params.get('utm_source') && `utm:${params.get('utm_source')}${params.get('utm_campaign') ? `/${params.get('utm_campaign')}` : ''}`);
+    if (c) localStorage.setItem(CLICK_ID_KEY, c.slice(0, 80));
   } catch {
     // localStorage can throw in locked-down browser contexts - tracking
     // is best-effort and should never break page load.
