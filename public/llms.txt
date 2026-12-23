@@ -1,28 +1,3 @@
 # Devstrum
 
-> Devstrum is an AI automation agency and consultancy that builds custom AI automations for growing businesses across Australia, the UK, and the UAE. We cut labour costs and free teams to focus on revenue - delivered in weeks, not quarters.
-
-## What we do
-- Automation Audit: a free 30-minute diagnostic that maps your workflows, spots bottlenecks, and picks the highest-leverage automation to build first.
-- AI Workflow Automation: custom workflows that eliminate repetitive work - customer service, data entry, lead qualification and routing - embedded in the tools your team already uses.
-- WhatsApp & Communication: instant 24/7 responses on WhatsApp, email, and social, with appointment reminders, follow-up sequences, and pre/post-sales support.
-- Websites & Maintenance: fast, mobile-first websites that convert, with AI chatbot lead capture and ongoing maintenance.
-- Custom Tool Integrations: connect CRM, email, calendar, and business apps (HubSpot, Salesforce, Zoho) and automate the data flow between them.
-- Monthly Growth Partnership: an ongoing, month-to-month partner that monitors, optimises, and expands your automations as you grow.
-
-## Products
-- Fitting Wizard Agent (built in partnership with Biotronic, the makers of Fitting Wizard): an AI booking assistant for Australian audiology clinics, already live with a multi-clinic audiology chain in Melbourne. Patients book, reschedule and cancel via Facebook Messenger, WhatsApp, Instagram, email, SMS, the clinic website or any other channel the practice chooses, at any hour, and the appointment is created inside Fitting Wizard against the correct site and practitioner, linked to the client record and tagged as booked by AI. Staff edits always take priority. Hosted in Australia, live in about five days, no build fee and no setup fee. Available as text (Messenger, WhatsApp, Instagram, email, SMS and any channel you choose), booking portals, and voice (an AI phone receptionist); scoped to the number of clinic locations and quoted on a demo call.
-
-## Who we serve
-Founders and growing businesses that want to cut labour costs and scale with AI automation, typically delivered within a few weeks. Every engagement starts with a free automation audit.
-
-## Pages
-- Home: https://devstrum.com/
-- Services: https://devstrum.com/services
-- Fitting Wizard Agent: https://devstrum.com/products/fitting-wizard
-- Work: https://devstrum.com/work
-- About: https://devstrum.com/about
-
-## Contact
-- Email: sumanth@devstrum.com
-- Website: https://devstrum.com
+> Devstrum is under revamp. Please check back soon.

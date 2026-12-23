@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://devstrum.com/sitemap.xml
+Disallow: /
